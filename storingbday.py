@@ -1,0 +1,11 @@
+frnd1 = input("Enter birthday of Friend 1: ")
+frnd2 = input("Enter birthday of Friend 2: ")
+frnd3 = input("Enter birthday of Friend 3: ")
+frnd4 = input("Enter birthday of Friend 4: ")
+frnd5 = input("Enter birthday of Friend 5: ")
+
+print("Friend 1 birthday:", frnd1)
+print("Friend 2 birthday:", frnd2)
+print("Friend 3 birthday:", frnd3)
+print("Friend 4 birthday:", frnd4)
+print("Friend 5 birthday:", frnd5)
